@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8ff">
+    <meta name="description" content="Find your people. Share your moments. Welcome to SANOZA Family.">
+    <title>SANOZA — Your people, your place</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="./styles.css?v=1">
+    <script src="./app.js?v=1" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SANOZA home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>SANOZA</span>
+      </a>
+      <label class="search-box">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        <input id="search-input" type="search" placeholder="Search SANOZA Family" aria-label="Search posts">
+        <kbd>⌘ K</kbd>
+      </label>
+      <div class="top-actions">
+        <a class="icon-button help-link" href="https://wa.me/27745751139" target="_blank" rel="noreferrer" aria-label="Contact SANOZA on WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.6a8 8 0 0 1-11.9 7l-4.1 1 1.1-4A8 8 0 1 1 20 11.6Z"></path><path d="M9 8.5c.3-.5.6-.5.9-.5.2 0 .4 0 .6.5l.7 1.5c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .7.6 1 1.5 1.8 2.5 2.3.3.1.5.1.7-.1l.8-.9c.2-.2.4-.2.7-.1l1.5.7c.3.1.4.3.4.5 0 .3-.2 1-.7 1.4-.5.5-1.3.7-2 .5-1.1-.2-2.4-.8-3.8-2.1-1.4-1.3-2.2-2.8-2.4-3.8-.2-.7.1-1.5.7-2Z"></path></svg>
+        </a>
+        <button id="auth-top-button" class="button button-outline" type="button">Log in</button>
+        <button id="top-avatar" class="avatar-button hidden" type="button" aria-label="Open your profile"></button>
+      </div>
+    </header>
+
+    <div class="page-grid">
+      <aside class="left-sidebar">
+        <section class="profile-mini" id="profile-mini">
+          <div class="avatar avatar-large avatar-blue">S</div>
+          <div class="profile-mini-copy"><strong>Welcome to SANOZA</strong><span>Find your people.</span></div>
+        </section>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-item active" type="button" data-nav="feed"><span class="nav-icon">⌂</span><span>Home feed</span></button>
+          <button class="nav-item" type="button" data-nav="profile"><span class="nav-icon">◉</span><span>My profile</span></button>
+        </nav>
+        <div class="sidebar-divider"></div>
+        <div class="sidebar-label">YOUR COMMUNITY</div>
+        <a class="community-card" href="#community">
+          <span class="community-icon">✳</span>
+          <span><strong>SANOZA Family</strong><small>Kindness lives here</small></span>
+          <span class="online-dot"></span>
+        </a>
+        <div class="sidebar-bottom">
+          <a class="sidebar-link" href="https://wa.me/27745751139" target="_blank" rel="noreferrer">
+            <span class="whatsapp-icon">◉</span> Say hello on WhatsApp
+          </a>
+          <p>Made for moments that matter.<br><strong>© 2026 SANOZA</strong></p>
+        </div>
+      </aside>
+
+      <main class="feed-column">
+        <section class="welcome-banner" id="community">
+          <div class="banner-copy">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> A PLACE TO BELONG</span>
+            <h1>Your people.<br><span>Your place.</span></h1>
+            <p>Good things grow when we share them.<br>Welcome to SANOZA Family.</p>
+            <button id="banner-join" class="button button-white" type="button">Join the family <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="banner-art" aria-hidden="true">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <div class="art-sun"></div><div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+            <div class="art-card"><span>✦</span><b>Better<br>together</b></div>
+            <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div>
+          </div>
+          <div class="banner-shape"></div>
+        </section>
+
+        <div class="section-heading">
+          <div><span class="eyebrow">THE GOOD STUFF</span><h2>Community feed</h2></div>
+          <div class="feed-filters" role="group" aria-label="Feed filter">
+            <button class="filter-button active" type="button" data-filter="recent">Recent</button>
+            <button class="filter-button" type="button" data-filter="popular">Popular</button>
+          </div>
+        </div>
+
+        <section class="composer card">
+          <div class="composer-top">
+            <div id="composer-avatar" class="avatar avatar-blue">S</div>
+            <button id="composer-prompt" class="composer-prompt" type="button">Share a moment with your family...</button>
+          </div>
+          <div class="composer-tools">
+            <button id="photo-action" class="composer-tool" type="button"><span class="tool-emoji photo-emoji">▧</span> Photo</button>
+            <span class="tool-divider"></span>
+            <button id="text-action" class="composer-tool" type="button"><span class="tool-emoji thought-emoji">✎</span> A little update</button>
+            <button id="composer-join" class="button button-primary button-small" type="button">Write a post <span aria-hidden="true">↗</span></button>
+          </div>
+        </section>
+        <input id="photo-input" type="file" accept="image/*" hidden>
+        <div id="feed-status" class="feed-status" aria-live="polite"></div>
+        <section id="feed" class="feed" aria-label="Community posts"></section>
+        <div id="empty-feed" class="empty-state hidden">
+          <span>✳</span><h3>No moments here yet</h3><p>Be the first to share something with SANOZA Family.</p>
+        </div>
+        <div class="end-note"><span>✦</span> You’re all caught up <span>✦</span></div>
+      </main>
+
+      <aside class="right-sidebar">
+        <section class="side-card people-card">
+          <div class="side-card-heading"><div><span class="eyebrow">SANOZA FAMILY</span><h3>Good to have you</h3></div><span class="family-count">✳ Growing</span></div>
+          <p class="side-intro">A little corner of the internet for sharing the things that make life lovely.</p>
+          <div class="member-stack">
+            <span class="member-avatar member-a">N</span><span class="member-avatar member-b">L</span>
+            <span class="member-avatar member-c">A</span><span class="member-avatar member-d">T</span>
+            <span class="member-avatar member-more">✦</span>
+          </div>
+          <div class="side-note"><span class="online-dot"></span> <strong>People make this place.</strong><br><span>Come as you are.</span></div>
+          <button id="side-join" class="button button-primary button-full" type="button">Find your people <span>→</span></button>
+        </section>
+
+        <section class="side-card values-card">
+          <span class="values-icon">✧</span><div class="eyebrow">OUR LITTLE PROMISE</div>
+          <h3>A softer corner<br>of the internet.</h3>
+          <p>Share with care. Celebrate each other. Leave a little kindness wherever you go.</p>
+          <div class="values-rule"></div>
+          <div class="values-tag"><span>♥</span> Made for the moments that matter</div>
+        </section>
+
+        <a class="whatsapp-card" href="https://wa.me/27745751139" target="_blank" rel="noreferrer">
+          <span class="whatsapp-bubble">◉</span><span><strong>Need a hand?</strong><small>Chat with us on WhatsApp</small></span><span class="whatsapp-arrow">↗</span>
+        </a>
+        <p class="right-footer">A community built with heart <span>♥</span></p>
+      </aside>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="mobile-nav-item active" type="button" data-nav="feed"><span>⌂</span>Home</button>
+      <button class="mobile-nav-item" id="mobile-create" type="button"><span>＋</span>Create</button>
+      <button class="mobile-nav-item" type="button" data-nav="profile"><span>◉</span>Profile</button>
+      <a class="mobile-nav-item" href="https://wa.me/27745751139" target="_blank" rel="noreferrer"><span>◌</span>Contact</a>
+    </nav>
+    <div id="modal-root"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
